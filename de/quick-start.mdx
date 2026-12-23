@@ -1,0 +1,93 @@
+---
+title: "Schnellstart"
+description: "Baue deine erste interne App mit appsome, vom ersten Satz bis zur App, die deine Kolleginnen und Kollegen öffnen können."
+---
+
+In dieser Anleitung baust du eine **App für die Geräteausleihe**: eine Liste mit Laptops, Kameras und anderen Geräten, die zeigt, wer was ausgeliehen hat und wann es zurückkommt. Sie steht für alles, was dein Team braucht. Du kannst jederzeit deine eigene Idee einsetzen.
+
+<Info>
+  Du brauchst ein Konto, das in appsome bauen darf, und dein Admin muss einen KI-Anbieter verbunden haben. Hat die Startseite kein Textfeld für deine Beschreibung, frage deinen Admin.
+</Info>
+
+<Steps>
+  <Step title="Anmelden">
+    Öffne die Adresse von appsome in deinem Unternehmen und melde dich an, zum Beispiel mit deinem Firmenkonto. Du kommst auf die Startseite.
+  </Step>
+  <Step title="App beschreiben">
+    Schreibe in das Textfeld, was die App können soll, in eigenen Worten und in deiner Sprache. Drücke dann **Enter**.
+
+    Probiere diese Beschreibung aus oder passe sie an deine Idee an:
+
+    ```text wrap
+    Baue eine App für die Ausleihe von Geräten in unserem Team. Sie hat eine Liste der Geräte mit Name, Kategorie, Inventarnummer und Status. Personen können ein Gerät ausleihen und geben ein Rückgabedatum an. Die Liste zeigt, wer welches Gerät hat, und hebt überfällige Rückgaben hervor. Dazu eine Suche und ein Filter nach Kategorie. Lege ein paar realistische Beispiele an.
+    ```
+
+    appsome legt ein Projekt an und beginnt zu bauen.
+
+    <Accordion title="Eine andere Idee verwenden">
+      ```text wrap
+      Baue ein Register für unsere Lieferantenverträge mit Lieferant, Ansprechperson, Beginn, Ende, Kündigungsfrist und jährlichen Kosten. Verträge, die in den nächsten 90 Tagen enden, stehen zuoberst.
+      ```
+
+      ```text wrap
+      Baue eine Checklisten-App für den Eintritt neuer Mitarbeitender. Jede neue Person erhält eine Liste mit Aufgaben, je mit verantwortlicher Person und Termin. Eine Übersicht zeigt, wie weit jeder Eintritt ist.
+      ```
+    </Accordion>
+  </Step>
+  <Step title="Zusehen, wie die erste Version entsteht">
+    Das Projekt öffnet sich mit dem **Chat** links und der **Vorschau** rechts. Der Chat listet die Aufgaben auf und zeigt, welche gerade läuft.
+
+    Ist etwas unklar, fragt appsome nach. Wähle eine Antwort oder schreibe eine eigene.
+  </Step>
+  <Step title="Datenmodell freigeben">
+    Muss die App etwas Neues speichern, zum Beispiel Geräte und Ausleihen, bittet appsome dich zuerst um eine Freigabe. Lies, was sich ändert, und wähle **Bestätigen**. Danach macht der Chat von selbst weiter.
+  </Step>
+  <Step title="Ausprobieren und Änderungen wünschen">
+    Benutze die Vorschau wie die echte App: Erfasse ein Gerät, leihe es aus, suche danach. Die Daten in der Vorschau sind Testdaten.
+
+    Wünsche dir danach eine Änderung nach der anderen:
+
+    ```text wrap
+    Ergänze eine Seite, die alle Ausleihen einer Person zeigt.
+    ```
+
+    Funktioniert etwas nicht, schreibe, was du gemacht und was du erwartet hast:
+
+    ```text wrap
+    Wenn ich nach «Kameras» filtere, ist die Liste leer. Sie sollte die zwei Kameras zeigen.
+    ```
+  </Step>
+  <Step title="Checks ansehen">
+    appsome prüft den Code auf Fehler und verletzte Regeln. Das Ergebnis steht im Projekt oben rechts. Öffne es, um die Befunde zu sehen, und wähle **Beheben**, damit der Agent einen Befund korrigiert.
+  </Step>
+  <Step title="App veröffentlichen">
+    1. Wähle oben rechts **Veröffentlichen**. Gibt es ungespeicherte Änderungen, gib ihnen einen Namen und wähle **Version speichern und vorbereiten**. Sonst wähle **Prüfen und vorbereiten**.
+    2. appsome prüft die Version und baut sie. Das dauert ein paar Minuten.
+    3. Wähle unter **Wer die App öffnen darf** die Option **Ändern**, um Personen und Gruppen hinzuzufügen und ihnen Rollen zu geben. Am Anfang stehen die Mitglieder des Projekts auf der Liste. Nur ein Projekt-Lead kann sie ändern.
+    4. Wähle **Freigabe beantragen**, oder **Veröffentlichen**, wenn du selbst entscheiden darfst.
+
+    In der Grundeinstellung gibt ein Admin die erste Veröffentlichung frei. Danach ist die App unter ihrer eigenen Adresse live, und alle auf der Liste können sie mit ihrem appsome-Konto öffnen.
+  </Step>
+</Steps>
+
+## Nach der Veröffentlichung
+
+Die veröffentlichte App und die Vorschau sind getrennt. Neue Änderungen erscheinen zuerst in der Vorschau. Deine Kolleginnen und Kollegen sehen sie, sobald du die neue Version veröffentlichst. Die Daten der veröffentlichten App bleiben dabei erhalten.
+
+War eine Änderung falsch, öffne im Projekt **Versionen**, stelle einen früheren Stand wieder her und veröffentliche ihn erneut.
+
+## Andere Wege, zu beginnen
+
+- **Leeres Projekt anlegen**: Wähle auf der Seite **Projekte** die Option **Neues Projekt**, gib einen Namen ein und beschreibe die App danach im Chat.
+- **Mit dem eigenen KI-Assistenten bauen**: Öffne im Projekt **Einstellungen** → **KI-Assistent verbinden** und trage die Adresse, die dort steht, in deinem Assistenten als MCP-Server ein.
+
+## Wie weiter
+
+<Columns cols={2}>
+  <Card title="Dashboard im Überblick" icon="table-columns" href="/de/dashboard-overview">
+    Finde dich auf der Startseite, in der Seitenleiste und bei deinen Projekten zurecht.
+  </Card>
+  <Card title="Willkommen bei appsome" icon="book-open" href="/de">
+    Die Grundbegriffe und wie appsome deine Daten unter Kontrolle hält.
+  </Card>
+</Columns>

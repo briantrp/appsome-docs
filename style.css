@@ -1,0 +1,49 @@
+/* What docs.json cannot set. Same values as the app (src/app/tokens.css in the appsome repository). */
+:root {
+    --almond-canvas: #eeeef0; /* Graphit 100 */
+}
+
+:root.dark {
+    --almond-canvas: #111113; /* Graphit 900 */
+}
+
+/* The content is white, as in the app. */
+:root:not(.dark) div:has(> main) {
+    background-color: #ffffff;
+}
+
+/* The open page is marked in Graphit, as in the sidebar of the app; amber stays for accents. */
+[data-active-nav-item="true"][aria-current] {
+    background-color: rgb(17 17 19 / 0.08);
+    color: #111113;
+}
+
+:root.dark [data-active-nav-item="true"][aria-current] {
+    background-color: rgb(255 255 255 / 0.12);
+    color: #ffffff;
+}
+
+/* Titles as in the app (type-title): medium weight, slightly tighter. */
+main :is(h1, h2, h3, h4) {
+    font-weight: 500;
+    letter-spacing: -0.01em;
+}
+
+/* Code in the same family as in the app. */
+:root {
+    --font-paper-mono: "SF Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* The Inter file of the app, for all weights. docs.json would register it for the regular weight only. */
+@font-face {
+    font-family: "Inter appsome";
+    src: url("/fonts/Inter-Variable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root:root {
+    --font-family-headings-custom: "Inter appsome", "Inter", system-ui, sans-serif;
+    --font-family-body-custom: "Inter appsome", "Inter", system-ui, sans-serif;
+}

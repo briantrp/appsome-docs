@@ -1,0 +1,93 @@
+---
+title: "Quick start"
+description: "Build your first internal app in appsome, from the first sentence to an app your colleagues can open."
+---
+
+In this guide you build an **equipment loan app**: a list of laptops, cameras and other devices that shows who has borrowed what and when it is due back. It stands in for anything your team needs, so swap in your own idea at any step.
+
+<Info>
+  Before you start, you need an account that may build in appsome, and your admin must have connected an AI provider. If the start page has no text box for your description, ask your admin.
+</Info>
+
+<Steps>
+  <Step title="Sign in">
+    Open the address of appsome in your company and sign in, for example with your company account. You land on the start page.
+  </Step>
+  <Step title="Describe your app">
+    Write in the text box what the app should do, in your own words and in your own language. Then press **Enter**.
+
+    Try this description, or adapt it to your own idea:
+
+    ```text wrap
+    Build an app for lending equipment in our team. It has a list of devices with name, category, inventory number and status. People can borrow a device and enter a return date. The list shows who has which device and highlights overdue returns. Add a search and a filter by category. Fill in a few realistic examples.
+    ```
+
+    appsome creates a project and starts building.
+
+    <Accordion title="Use another idea">
+      ```text wrap
+      Build a register for our supplier contracts with supplier, contact person, start, end, notice period and annual cost. Show contracts that end in the next 90 days at the top.
+      ```
+
+      ```text wrap
+      Build a checklist app for onboarding new employees. Each new person gets a list of tasks with an owner and a due date. An overview shows how far each onboarding has come.
+      ```
+    </Accordion>
+  </Step>
+  <Step title="Watch the first version appear">
+    The project opens with the **chat** on the left and the **preview** on the right. The chat lists the tasks and shows which one is in progress.
+
+    If something is unclear, appsome asks. Choose an answer or write your own.
+  </Step>
+  <Step title="Approve the data model">
+    When the app needs to store something new, such as devices and loans, appsome asks for your approval first. Read what changes and select **Approve**. The chat then carries on by itself.
+  </Step>
+  <Step title="Try it and ask for changes">
+    Use the preview like the real app: add a device, borrow it, search for it. The data in the preview is test data.
+
+    Then ask for one change at a time:
+
+    ```text wrap
+    Add a page that shows all loans of one person.
+    ```
+
+    If something does not work, say what you did and what you expected:
+
+    ```text wrap
+    When I filter by "Cameras", the list is empty. It should show the two cameras.
+    ```
+  </Step>
+  <Step title="Look at the checks">
+    appsome checks the code for mistakes and broken rules. The result is at the top right of the project. Open it to see the findings, and select **Fix** to have the agent correct one.
+  </Step>
+  <Step title="Publish the app">
+    1. Select **Publish** at the top right. If there are unsaved changes, name them and select **Save version and prepare**. Otherwise select **Check and prepare**.
+    2. appsome checks the version and builds it. This takes a few minutes.
+    3. Under **Who may open the app**, select **Change** to add people and groups and give them roles. At the start, the list contains the members of the project. Only a project lead can change it.
+    4. Select **Request approval**, or **Publish** if you may decide yourself.
+
+    By default, an admin approves the first publication. After that, the app is live at its own address, and everyone on the list can open it with their appsome account.
+  </Step>
+</Steps>
+
+## After publishing
+
+The published app and the preview are separate. New changes appear in the preview first. Your colleagues see them once you publish the new version. The data of the published app is kept.
+
+If a change turns out to be wrong, open **Versions** in the project, restore an earlier state and publish it again.
+
+## Other ways to start
+
+- **Create an empty project**: Select **New project** on the **Projects** page, give it a name and describe the app in the chat afterwards.
+- **Build with your own AI assistant**: Open **Settings** → **Connect AI assistant** in a project and add the address shown there to your assistant as an MCP server.
+
+## Keep going
+
+<Columns cols={2}>
+  <Card title="Dashboard overview" icon="table-columns" href="/dashboard-overview">
+    Find your way around the start page, the sidebar and your projects.
+  </Card>
+  <Card title="Welcome to appsome" icon="book-open" href="/">
+    The core concepts and how appsome keeps your data under control.
+  </Card>
+</Columns>

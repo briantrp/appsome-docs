@@ -1,0 +1,111 @@
+---
+title: "Willkommen bei appsome"
+description: "Mit appsome bauen Teams interne Apps, indem sie sie beschreiben, in der eigenen Umgebung und unter Kontrolle der IT."
+---
+
+appsome ist eine Plattform für interne Software, die dein Unternehmen selbst betreibt. Du beschreibst in eigenen Worten, was du brauchst, und appsome baut daraus eine funktionierende Web-App mit eigener Oberfläche, eigenem Server und eigener Datenbank. Ist die App fertig, veröffentlichst du sie für die Personen, die sie brauchen.
+
+appsome läuft auf dem eigenen Server deines Unternehmens, hinter der Anmeldung deines Unternehmens. Apps, Code und Daten bleiben dort. Nur was das KI-Modell zum Bauen braucht, geht an den KI-Anbieter, den dein Unternehmen gewählt hat. Mehr dazu unter [Sicherheit und Kontrolle](#sicherheit-und-kontrolle).
+
+## Grundbegriffe
+
+Fünf Begriffe kommen in appsome überall vor:
+
+- **Workspace**: Das appsome deines Unternehmens. Er enthält alle Personen, Gruppen, Projekte und Einstellungen. Jede Installation hat einen Workspace.
+- **Projekt**: Eine App. Zum Projekt gehören der Chat, die Vorschau, der Code und alle Versionen der App.
+- **Chat**: Hier sagst du, was du möchtest. appsome baut in kleinen Schritten, zeigt den Fortschritt und fragt nach, wenn etwas unklar ist.
+- **Version**: Ein gespeicherter Stand der App. Du kannst jederzeit auf eine frühere Version zurückgehen.
+- **Freigabe**: Ein Entscheid, den nur ein Mensch treffen kann. Wichtige Schritte wie das Veröffentlichen warten darauf.
+
+## Warum appsome
+
+**Von der Idee zur App ohne Entwicklungsprojekt**\
+Beschreibe, was du brauchst, und sieh das Ergebnis schon während des Bauens in der Vorschau.
+
+**In der eigenen Umgebung**\
+appsome und alle Apps laufen auf Infrastruktur, die dein Unternehmen kontrolliert.
+
+**Echter Code**\
+Jede App ist eine echte Web-Anwendung mit React und TypeScript. Der Code jedes Projekts liegt in einem eigenen Git-Repository auf eurem Server.
+
+**Die IT behält die Kontrolle**\
+Admins legen fest, wer bauen darf, welcher KI-Anbieter genutzt wird und wer eine App freigibt, bevor sie live geht.
+
+## Für wen appsome ist
+
+**Fachabteilungen**
+
+- Ersetzen Tabellen und E-Mail-Ketten durch eine App, die zur eigenen Arbeitsweise passt
+- Bauen ohne Programmierkenntnisse
+
+**IT und Sicherheit**
+
+- Sehen jede App und wer sie öffnen darf
+- Legen die Regeln für das Veröffentlichen fest und verfolgen jede Änderung im Audit-Log
+
+**Entwicklerinnen und Entwickler**
+
+- Bauen mit dem KI-Assistenten, den sie schon nutzen, zum Beispiel Claude, ChatGPT oder Cursor, verbunden über MCP
+- Lesen den Code jedes Projekts und verweisen im Chat auf eine bestimmte Zeile
+
+## Was du bauen kannst
+
+appsome ist für interne Web-Apps gemacht:
+
+- **Anträge und Bewilligungen**: Ferienanträge, Beschaffungsanträge, Bewilligungen
+- **Register**: Verträge, Risiken, Geräte, Lieferanten
+- **Checklisten und Kontrollen**: Eintritte, Sicherheitsrundgänge, wiederkehrende Prüfungen
+- **Übersichten und Berichte**: Statusübersichten, Kennzahlen, Auswertungen
+
+Öffentliche Websites, Onlineshops und mobile Apps für die App Stores baut appsome nicht. Veröffentlichte Apps verlangen immer eine Anmeldung.
+
+## So funktioniert es
+
+<Steps>
+  <Step title="App beschreiben">
+    Starte ein Projekt und schreibe, was die App können soll. Ein paar Sätze genügen.
+  </Step>
+  <Step title="Im Chat verfeinern">
+    Probiere die App in der Vorschau aus und wünsche Änderungen. Die Vorschau arbeitet nur mit Testdaten.
+  </Step>
+  <Step title="Prüfen">
+    appsome prüft den Code auf Fehler und Sicherheitsprobleme. Die Ergebnisse siehst du im Projekt.
+  </Step>
+  <Step title="Veröffentlichen">
+    Wähle, wer die App öffnen darf, und beantrage die Veröffentlichung. Nach der Freigabe ist die App unter ihrer eigenen Adresse live.
+  </Step>
+</Steps>
+
+## Sicherheit und Kontrolle
+
+**Zugang und Identität**
+
+- Single Sign-on mit OIDC oder SAML und automatische Kontoverwaltung mit SCIM
+- Zwei-Faktor-Authentifizierung
+- Zugriff auf jede App für ausgewählte Personen und Gruppen
+
+**KI-Anbieter nach Wahl**
+
+- Dein Admin verbindet den Anbieter für den Chat, zum Beispiel Anthropic, Amazon Bedrock, Azure, Google Vertex AI, Infomaniak oder einen OpenAI-kompatiblen Dienst
+- Beim Bauen gehen Eingaben und Code an diesen Anbieter. Baust du mit einem eigenen KI-Assistenten, gehen sie an dessen Anbieter
+
+**Trennung und Nachvollziehbarkeit**
+
+- Jede veröffentlichte App hat eine eigene Datenbank
+- Änderungen am Datenmodell einer App warten auf die Freigabe eines Menschen
+- Das Audit-Log hält fest, wer was gebaut, freigegeben und veröffentlicht hat
+
+## Nächste Schritte
+
+<Columns cols={2}>
+  <Card title="Schnellstart" icon="rocket" href="/de/quick-start">
+    Baue deine erste App, Schritt für Schritt.
+  </Card>
+  <Card title="Dashboard im Überblick" icon="table-columns" href="/de/dashboard-overview">
+    Finde dich in appsome zurecht.
+  </Card>
+</Columns>
+
+## Hilfe erhalten
+
+Funktioniert etwas in deiner App nicht, beschreibe das Problem zuerst im Chat des Projekts. Bei Fragen zu Zugriff, Veröffentlichung oder deinem Konto wende dich an den appsome-Admin in deinem Unternehmen.
